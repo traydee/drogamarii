@@ -98,6 +98,21 @@ h1 em{display:block;font-family:var(--hand);font-style:normal;font-weight:600;fo
 .tl li{display:grid;grid-template-columns:114px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--line)}
 .tl b{color:var(--rose);font-weight:700}
 
+.sing{display:grid;grid-template-columns:minmax(0,364fr) minmax(0,820fr);gap:clamp(32px,4.45vw,64px);align-items:center;padding-bottom:110px}
+.sing .soft{margin-top:22px;font-size:20px}
+.films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.film{background:#fff;border-radius:5px;padding:12px 12px 16px;transform:rotate(-2deg);box-shadow:1px 8px 28px #39152724;transition:transform .2s}
+.film+.film{transform:rotate(2deg)}
+.film.on,.film:focus-within{transform:none}
+.film a{display:block;position:relative;border-radius:2px;overflow:hidden}
+.film a:focus-visible{border-radius:2px}
+.film img,.film iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:0}
+.play{position:absolute;left:12px;bottom:12px;width:54px;height:54px;display:grid;place-items:center;border-radius:50%;background:var(--rose);color:#fff;transition:background .15s}
+.film a:hover .play{background:#ab2150}
+.play .i{fill:currentColor;margin-left:3px}
+.film figcaption{margin-top:12px;text-align:center;text-wrap:balance;font-size:15px;line-height:1.4;color:var(--soft)}
+.film b{display:block;font:500 30px/1.15 var(--hand);color:var(--ink);margin-bottom:4px}
+
 .needs{background:var(--pink)}
 .needs .wrap{padding-block:80px}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px;margin:44px 0}
@@ -123,6 +138,8 @@ h1 em{display:block;font-family:var(--hand);font-style:normal;font-weight:600;fo
 @media(max-width:1000px){
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px}
  .burger{display:block}
+ .sing{grid-template-columns:minmax(0,1fr)}
+ .sing .soft{max-width:620px}
  .links{display:none;position:absolute;z-index:5;top:calc(100% + 10px);right:0;flex-direction:column;gap:0;min-width:230px;padding:10px 22px;background:#fff;border-radius:18px;box-shadow:0 14px 35px #5c193233;font-size:18px}
  .links[data-open]{display:flex}
  .links a{padding-block:12px}
@@ -137,6 +154,8 @@ h1 em{display:block;font-family:var(--hand);font-style:normal;font-weight:600;fo
  .home{width:min(430px,94%);margin-inline:auto;left:2.5%}
  .story{padding:64px var(--pad);gap:56px}
  .dance{width:min(380px,92%);margin:30px auto 0}
+ .sing{padding-bottom:72px}
+ .films{grid-template-columns:minmax(0,1fr);gap:36px;width:min(430px,96%);margin-inline:auto}
  .needs .wrap,.help{padding-block:60px}
  .grid{margin:34px 0}
  .write,.base{flex-direction:column;align-items:flex-start}
@@ -163,7 +182,7 @@ h1 em{display:block;font-family:var(--hand);font-style:normal;font-weight:600;fo
 </script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><symbol id="i-heart-handshake" viewBox="0 0 24 24"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></symbol><symbol id="i-share-2" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /> <circle cx="6" cy="12" r="3" /> <circle cx="18" cy="19" r="3" /> <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /> <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></symbol><symbol id="i-hospital" viewBox="0 0 24 24"><path d="M12 7v4" /> <path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M14 9h-4" /> <path d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2" /> <path d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16" /></symbol><symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol><symbol id="i-scan-line" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <path d="M7 12h10" /></symbol><symbol id="i-train-front" viewBox="0 0 24 24"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" /> <path d="m9 15-1-1" /> <path d="m15 15 1-1" /> <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" /> <path d="m8 19-2 3" /> <path d="m16 19 2 3" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-music-2" viewBox="0 0 24 24"><path d="m19 6-5.2-3.9a.5.5 0 0 0-.8.4V18" /> <circle cx="9" cy="18" r="4" /></symbol><symbol id="i-percent" viewBox="0 0 24 24"><line x1="19" x2="5" y1="5" y2="19" /> <circle cx="6.5" cy="6.5" r="2.5" /> <circle cx="17.5" cy="17.5" r="2.5" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><symbol id="i-heart-handshake" viewBox="0 0 24 24"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></symbol><symbol id="i-share-2" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /> <circle cx="6" cy="12" r="3" /> <circle cx="18" cy="19" r="3" /> <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /> <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></symbol><symbol id="i-hospital" viewBox="0 0 24 24"><path d="M12 7v4" /> <path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M14 9h-4" /> <path d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2" /> <path d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16" /></symbol><symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol><symbol id="i-scan-line" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <path d="M7 12h10" /></symbol><symbol id="i-train-front" viewBox="0 0 24 24"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" /> <path d="m9 15-1-1" /> <path d="m15 15 1-1" /> <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" /> <path d="m8 19-2 3" /> <path d="m16 19 2 3" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-music-2" viewBox="0 0 24 24"><path d="m19 6-5.2-3.9a.5.5 0 0 0-.8.4V18" /> <circle cx="9" cy="18" r="4" /></symbol><symbol id="i-percent" viewBox="0 0 24 24"><line x1="19" x2="5" y1="5" y2="19" /> <circle cx="6.5" cy="6.5" r="2.5" /> <circle cx="17.5" cy="17.5" r="2.5" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol></svg>
 <header class="hero">
  <div class="wrap">
   <div class="nav">
@@ -218,6 +237,17 @@ h1 em{display:block;font-family:var(--hand);font-style:normal;font-weight:600;fo
  </div>
 </section>
 
+<section class="wrap sing" id="spiew">
+ <div>
+  <h2><span data-l="pl">Masza śpiewa</span><span data-l="ru" lang="ru">Маша поёт</span></h2>
+  <p class="soft" data-l="pl">W latach 2010–2016 zdobyła 20 nagród i dyplomów na konkursach wokalnych, w tym Grand Prix i siedem pierwszych miejsc.</p><p class="soft" data-l="ru" lang="ru">В 2010–2016 годах она получила 20 наград и дипломов на вокальных конкурсах, среди них Гран-при и семь первых мест.</p>
+ </div>
+ <div class="films">
+  <figure class="film"><a href="https://www.youtube.com/watch?v=nqGexaO5XoY" target="_blank" rel="noopener" data-yt="nqGexaO5XoY" aria-label="Film: Masza śpiewa z orkiestrą w Kłajpedzie" data-label-ru="Видео: Маша поёт с оркестром в Клайпеде"><img src="img/film-klajpeda.jpg" width="800" height="450" loading="lazy" alt=""><span class="play"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-play"/></svg></span></a><figcaption><b><span data-l="pl">Z orkiestrą w Kłajpedzie</span><span data-l="ru" lang="ru">С оркестром в Клайпеде</span></b><span data-l="pl">Koncert finalistów<br>YouTube, 4 min</span><span data-l="ru" lang="ru">Концерт финалистов<br>YouTube, 4 мин</span></figcaption></figure>
+  <figure class="film"><a href="https://www.youtube.com/watch?v=omCF9L42Wtg" target="_blank" rel="noopener" data-yt="omCF9L42Wtg" aria-label="Film: Masza śpiewa „Dwa głosy”" data-label-ru="Видео: Маша поёт «Два голоса»"><img src="img/film-dwa-glosy.jpg" width="800" height="450" loading="lazy" alt=""><span class="play"><svg class="i" width="22" height="22" aria-hidden="true"><use href="#i-play"/></svg></span></a><figcaption><b><span data-l="pl">„Dwa głosy”</span><span data-l="ru" lang="ru">«Два голоса»</span></b><span data-l="pl">Złota Gwiazda festiwalu Art Sensation<br>YouTube, 3 min</span><span data-l="ru" lang="ru">«Золотая звезда» фестиваля Art Sensation<br>YouTube, 3 мин</span></figcaption></figure>
+ </div>
+</section>
+
 <section class="needs" id="zbiorka">
  <div class="wrap">
   <h2><span data-l="pl">Na co zbieramy?</span><span data-l="ru" lang="ru">На что собираем?</span></h2>
@@ -262,6 +292,7 @@ h1 em{display:block;font-family:var(--hand);font-style:normal;font-weight:600;fo
   const setLang = l => {
     root.lang = l;
     for (const i of all('img[data-alt-ru]')) { i.dataset.altPl ??= i.alt; i.alt = l === 'ru' ? i.dataset.altRu : i.dataset.altPl; }
+    for (const a of all('a[data-label-ru]')) { a.dataset.labelPl ??= a.ariaLabel; a.ariaLabel = l === 'ru' ? a.dataset.labelRu : a.dataset.labelPl; }
     for (const b of all('.lang button')) b.setAttribute('aria-pressed', b.dataset.set === l);
   };
   for (const b of all('.lang button')) b.addEventListener('click', () => { setLang(b.dataset.set); try { localStorage.setItem('lang', b.dataset.set); } catch (e) {} });
@@ -273,6 +304,17 @@ h1 em{display:block;font-family:var(--hand);font-style:normal;font-weight:600;fo
   menu.addEventListener('click', e => { if (e.target.closest('a')) toggle(false); });
   document.addEventListener('click', e => { if (!e.target.closest('.nav')) toggle(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.hasAttribute('data-open')) { toggle(false); burger.focus(); } });
+
+  // YouTube loads only after a click
+  for (const a of all('a[data-yt]')) a.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&rel=0&playsinline=1&hl=' + root.lang;
+    f.title = a.ariaLabel; f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture'; f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    a.closest('.film').classList.add('on'); a.replaceWith(f); f.focus();
+  });
 
   const label = document.getElementById('share-label'), labelHtml = label.innerHTML;
   const copy = async text => {
