@@ -146,35 +146,72 @@ h1 em{display:block;font-family:var(--hand);font-style:normal;font-weight:600;fo
 }
 @media(min-width:801px) and (max-width:1439px){:root{--h1:6.32vw}html[lang=ru]{--h1:5.5vw}}
 @media(max-width:800px){
- .nav{padding-top:18px;gap:12px}
- .intro,.story,.help{grid-template-columns:minmax(0,1fr)}
- .intro{padding:34px 0 64px;gap:48px}
- .appeal{padding-top:0}
- .lead{margin:22px 0 26px}
- .home{width:min(430px,94%);margin-inline:auto;left:2.5%}
- .story{padding:64px var(--pad);gap:56px}
- .dance{width:min(380px,92%);margin:30px auto 0}
- .sing{padding-bottom:72px}
- .films{grid-template-columns:minmax(0,1fr);gap:36px;width:min(430px,96%);margin-inline:auto}
- .needs .wrap,.help{padding-block:60px}
- .grid{margin:34px 0}
- .write,.base{flex-direction:column;align-items:flex-start}
+ :root{--pad:max(22px,5.64vw);--h1:min(12.82vw,76px)}
+ html[lang=ru]{--h1:min(11.4vw,68px)}
+ h2{font-size:34px;letter-spacing:-.041em}
+ h3{font-size:21px;letter-spacing:-.031em}
+
+ .nav{padding-top:12px;margin-inline:-2px;gap:8px}
+ .nav .logo{font-size:21px;letter-spacing:-.038em}
+ .nav .logo .i{width:28px;height:28px}
+ .tools{gap:clamp(0px,100vw - 359px,31px)}
+ .lang .i{margin-right:0}
+ .lang button{padding:12px 8px}
+ .burger{padding:10px 8px;margin-right:-8px}
+ .burger .i{width:24px;height:24px}
+
+ .intro{display:flex;flex-direction:column;align-items:center;gap:0;padding:26px 0 43px;text-align:center}
+ .appeal{display:contents}
+ h1{order:1;letter-spacing:-.04em}
+ h1 em{font-size:1.14em;letter-spacing:-.028em}
+ .home{order:2;width:min(65.1vw,380px);left:min(2.8vw,16px);margin:21px 0 34px}
+ .lead{order:3;max-width:480px;margin:0 0 20px;font-size:17px;line-height:1.45}
+ .row{order:4;justify-content:center;gap:8px}
+ .status{order:5;justify-content:center;gap:6px;margin-top:16px;font-size:13px}
+ .btn{min-height:48px;padding:14px;gap:7px;font-size:14px}
+ .btn .i{width:17px;height:17px}
+
+ .home .card{padding:8px}
+ .home .card img{aspect-ratio:238/263}
+ .card figcaption,.dance figcaption{font-size:clamp(20px,5.5vw,30px)}
+ .home figcaption{margin-top:3px}
+ .home .tape{left:29.5%;top:0;width:35%;height:24px}
+ .home .draw{top:85.2%;width:24.8%;stroke-width:9}
+
+ .story{display:block;padding:48px var(--pad)}
+ .dance{width:min(66.7vw,380px);left:max(-3.6vw,-20px);margin:24px auto 36px}
+ .dance .card{padding:8px}
+ .dance img{aspect-ratio:244/342}
+ .dance figcaption{margin-top:4px}
+ .dance .tape{left:33.5%;top:-24px;width:36.5%;height:24px}
+ .story .soft,.sing .soft{margin:14px 0;font-size:16px}
+ .tl li{grid-template-columns:minmax(0,1fr);gap:5px;padding:14px 0;font-size:16px}
+
+ .sing{gap:26px;padding-bottom:56px}
+ .sing .soft{margin-bottom:0}
+ .films{grid-template-columns:minmax(0,1fr);gap:28px;width:min(430px,94%);margin-inline:auto}
+ .film{padding:8px 8px 12px}
+ .film figcaption{margin-top:8px;font-size:14px}
+ .film b{font-size:24px;margin-bottom:2px}
+ .play{left:10px;bottom:10px;width:48px;height:48px}
+
+ .needs .wrap,.help{padding-block:48px}
+ .grid{gap:22px 32px;margin:26px 0}
+ .grid h3{margin:6px 0}
+ .grid p,.ways p{font-size:16px}
+ .fund{flex-direction:column;align-items:flex-start;gap:10px;padding:18px;font-size:16px}
+ .help{grid-template-columns:minmax(0,1fr);gap:12px}
+ .quote{margin-top:16px;font-size:31px}
+
+ .foot .wrap{padding-block:38px}
+ .write{flex-direction:column;align-items:flex-start;gap:20px}
+ .write h2{font-size:42px}
+ .write p{line-height:1.4}
+ .base{flex-direction:column;align-items:flex-start;gap:16px;margin-top:28px;line-height:1.5}
 }
-@media(max-width:560px){
- .logo{font-size:23px;gap:8px}
- .tools{gap:0}
- .burger{padding:8px 4px 8px 8px}
- .lang .i{display:none}
- .row .btn{width:100%}
- .tl li{grid-template-columns:minmax(0,1fr);gap:2px}
- .grid{grid-template-columns:minmax(0,1fr);gap:28px}
- .grid li{display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:18px}
- .grid h3{margin:3px 0 6px}
- .grid p{grid-column:2}
- .fund{align-items:flex-start;padding:22px 20px;gap:16px}
- .ways li{gap:16px}
- .mail{font-size:17px;gap:12px;padding:16px 22px}
-}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:389px){html[lang=ru] .btn{padding-inline:11px;gap:6px;font-size:13px}}
+@media(max-width:357px){.btn{padding-inline:11px;gap:6px;font-size:13px}.nav .logo{gap:6px;font-size:19px}.lang .i{display:none}.mail{padding:16px 20px;gap:12px;font-size:17px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 <script>
