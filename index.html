@@ -4,156 +4,298 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Droga Marii</title>
-<meta name="description" content="Masza ma 25 lat i kocha taniec. Po operacji w Paryżu czeka ją rehabilitacja. Pomóż jej wrócić na parkiet.">
-<meta property="og:title" content="Pomóż Maszy wrócić na parkiet">
-<meta property="og:description" content="Masza ma 25 lat i kocha taniec. Po operacji w Paryżu czeka ją rehabilitacja.">
+<meta name="description" content="Masza ma 25 lat. Po operacji guza mózgu czeka ją długa rehabilitacja. Pomóż jej wrócić do tańca.">
+<meta property="og:title" content="Pomóż Maszy wrócić do tańca">
+<meta property="og:description" content="Masza ma 25 lat. Po operacji czeka ją długa rehabilitacja. Jej marzeniem jest znów stanąć na parkiecie.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://drogamarii.pl/">
 <meta property="og:image" content="https://drogamarii.pl/img/og.jpg">
 <meta property="og:image:width" content="638">
-<meta property="og:image:height" content="335">
+<meta property="og:image:height" content="334">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://drogamarii.pl/">
-<meta name="theme-color" content="#fbf7f2">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%235e7a58'/%3E%3Cpath d='M16 24C6 17 8 9 13 9c2 0 3 2 3 3 0-1 1-3 3-3 5 0 7 8-3 15z' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#fff2f5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23c62c60'/%3E%3Cpath d='M16 24C6 17 8 9 13 9c2 0 3 2 3 3 0-1 1-3 3-3 5 0 7 8-3 15z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/caveat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Cormorant Garamond';font-weight:600;font-display:swap;src:url(fonts/cormorant-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:'Cormorant Garamond';font-weight:600;font-display:swap;src:url(fonts/cormorant-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:'Cormorant Garamond';font-weight:600;font-display:swap;src:url(fonts/cormorant-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Manrope';font-weight:200 800;font-display:swap;src:url(fonts/manrope-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-weight:200 800;font-display:swap;src:url(fonts/manrope-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Manrope';font-weight:200 800;font-display:swap;src:url(fonts/manrope-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'DM Sans';font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'DM Sans';font-weight:100 1000;font-display:swap;src:url(fonts/dm-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Caveat';font-weight:400 700;font-display:swap;src:url(fonts/caveat-cyrillic.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Caveat';font-weight:400 700;font-display:swap;src:url(fonts/caveat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Caveat';font-weight:400 700;font-display:swap;src:url(fonts/caveat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--ink:#301e34;--soft:#625669;--rose:#c62c60;--pink:#fff2f5;--line:#ede4e9;--tape:#f4d591;--head:'Manrope',system-ui,sans-serif;--text:'DM Sans','Manrope',system-ui,sans-serif;--hand:'Caveat',cursive;--pad:clamp(20px,6.667vw,96px);--h1:min(13.6vw,91px)}
+/* DM Sans has no Cyrillic */
+html[lang=ru]{--text:'Manrope',system-ui,sans-serif;--h1:min(11.6vw,80px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{margin:0;overflow-x:clip;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-html[lang=pl] [data-l=ru],html[lang=ru] [data-l=pl]{display:none!important}
-.serif,h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.05;margin:0 0 .45em}
-p{margin:0 0 1em;max-width:62ch}
-img,video{max-width:100%;display:block}
-a{color:inherit}
-.soon{display:inline-block;margin-top:14px;font-size:15px;line-height:1.45;background:var(--sage2);color:var(--ink);border-radius:12px;padding:10px 14px;max-width:44ch}
-[hidden]{display:none!important}
-.lang{display:inline-flex;border-radius:99px;overflow:hidden;border:1px solid currentColor}
-.lang button{all:unset;cursor:pointer;padding:6px 14px;min-height:32px;font-weight:600;font-size:15px}
-.lang button[aria-pressed=true]{background:var(--lb);color:var(--lf)}
-.lang button:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 var(--text);overflow-x:clip}
+html[lang=pl] [data-l=ru],html[lang=ru] [data-l=pl],[hidden]{display:none!important}
+h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--rose);outline-offset:4px;border-radius:6px}
+.i{flex:none;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h2,h3,.logo{font-family:var(--head);font-weight:800;letter-spacing:-.045em;line-height:1.13}
+h2{font-size:clamp(34px,3.62vw,52px)}
+h3{font-size:24px}
+.wrap{max-width:1440px;margin:0 auto;padding-inline:var(--pad)}
+.soft{color:var(--soft)}
+.rose{flex:none;color:var(--rose)}
+.nw{white-space:nowrap}
+p{text-wrap:pretty}
 
+.hero{background:var(--pink);overflow:clip}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:30px;margin-inline:-4px;position:relative}
+.logo,.mail{flex:none}
+.logo{display:flex;align-items:center;gap:10px;font-size:27px;white-space:nowrap}
+.logo .i{color:var(--rose)}
+.links{display:flex;gap:clamp(20px,3.05vw,44px);font-size:16px;font-weight:600;line-height:1.3}
+.links a{padding-block:8px;text-decoration:underline transparent;text-underline-offset:6px;transition:text-decoration-color .15s}
+.links a:hover{text-decoration-color:var(--rose)}
+.tools{display:flex;align-items:center;gap:8px}
+.lang{display:flex;align-items:center;font-size:16px;line-height:1.3}
+.lang .i{margin-right:6px}
+.lang button{padding:8px 6px;font-weight:500;color:var(--soft)}
+.lang button[aria-pressed=true]{font-weight:700;color:var(--rose)}
+.lang i{color:#c6b9c2;font-style:normal}
+.burger{display:none;padding:8px}
+.burger[aria-expanded=true] .i:first-child,.burger[aria-expanded=false] .i:last-child{display:none}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) min(482px,36vw);gap:clamp(24px,3vw,44px);align-items:center;padding:59px min(42px,2.9vw) 85px 0}
+.appeal{padding-top:38px}
+h1{font-family:var(--head);font-weight:800;font-size:var(--h1);letter-spacing:-.045em;line-height:1.13}
+h1 em{display:block;font-family:var(--hand);font-style:normal;font-weight:600;font-size:1.1em;letter-spacing:-.03em;line-height:1.06;color:var(--rose)}
+.lead{max-width:535px;margin:32px 0 34px;font-size:clamp(19px,1.53vw,22px);color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:16px 28px;border:1px solid #e6cfd8;border-radius:50px;background:#fff;font-size:17px;font-weight:700;line-height:1.3;transition:background .15s,border-color .15s}
+.btn:hover{border-color:var(--rose)}
+.btn.main{background:var(--rose);border-color:var(--rose);color:#fff}
+.btn.main:hover{background:#ab2150}
+.btn:focus-visible{border-radius:50px}
+.status{display:flex;align-items:center;gap:9px;margin-top:22px;font-size:15px;font-weight:500;line-height:1.35;color:var(--soft)}
 
-:root{--bg:#fbf7f2;--ink:#2b2623;--soft:#685f58;--sage:#5e7a58;--sage2:#eef2ea;--warm:#f3e6dc;--paper:#fff;--line:#e9dfd4;--lb:#2b2623;--lf:#fff}
-body{background:var(--bg);color:var(--ink)}
-.top{display:flex;justify-content:space-between;align-items:center;padding:14px max(5vw,16px)}
-.top b{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;max-width:1240px;margin:0 auto;padding:4px max(5vw,16px) clamp(40px,6vw,80px)}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
-.shot img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border-radius:22px}
-@media(max-width:860px){.shot img{max-height:64svh}}
-h1{font-size:clamp(40px,5.4vw,68px)}
-.sub{font-size:clamp(19px,2vw,22px);color:var(--soft);max-width:34ch}
-.sub strong{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:62px;padding:14px 40px;border-radius:99px;background:var(--sage);color:#fff;font-weight:700;font-size:20px;text-decoration:none;box-shadow:0 12px 26px -12px #5e7a58}
-.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-@media(max-width:560px){.btn{width:100%}}
-.band{padding:clamp(52px,8vw,112px) max(5vw,16px)}
-.wrap{max-width:1080px;margin:0 auto}
-h2{font-size:clamp(34px,4.6vw,54px)}
-.story{background:var(--paper);border-block:1px solid var(--line)}
-.tl{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:0}
-.tl li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--line)}
-@media(max-width:560px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
-.tl time{font-weight:700;color:var(--sage)}
-.tl p{margin:0}
-.tl .now{background:var(--warm);border-radius:16px;border:0;padding:18px 20px;margin-top:8px}
-.need{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
-@media(max-width:760px){.need{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.need div{background:var(--sage2);border-radius:16px;padding:18px}
-.need b{display:block;font-size:17px;margin-bottom:4px}
-.need span{font-size:15px;color:var(--soft)}
-.hope .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,88px);align-items:center}
-@media(max-width:760px){.hope .wrap{grid-template-columns:minmax(0,1fr)}.hope img{max-height:70svh}}
-.hope img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:24px}
-.hope .q{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(32px,4.2vw,50px);line-height:1.1;margin-bottom:20px}
-.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
-@media(max-width:760px){.ways{grid-template-columns:minmax(0,1fr)}}
-.ways div{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}
-.ways b{display:block;margin-bottom:4px}
-.ways span{font-size:15px;color:var(--soft)}
-.ways b span,.need b span{font-size:inherit;color:inherit}
-.end{text-align:center;background:var(--warm)}
-.end p{margin-inline:auto;color:var(--soft)}
-.mail{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(28px,4vw,42px);text-decoration:none;border-bottom:1.5px solid var(--sage);overflow-wrap:anywhere}
-footer{background:var(--warm);color:#8b8178;font-size:14px;text-align:center;padding:0 16px 32px}
+.photo{position:relative}
+.card{background:#fff;border-radius:6px;padding:13px 13px 16px;transform-origin:0 0;transform:rotate(4deg);box-shadow:2px 14px 35px #5c193224}
+.card img{width:100%;height:auto;object-fit:cover;border-radius:3px}
+.card figcaption{margin-top:9px;text-align:center;font:500 32px/1.25 var(--hand)}
+.tape{position:absolute;background:var(--tape);transform-origin:0 0}
+.home img{aspect-ratio:456/520}
+.home .tape{left:30.7%;top:10px;width:32.8%;height:39px;transform:rotate(-7deg);opacity:.72}
+.home .draw{position:absolute;left:80.3%;top:85.4%;width:21.6%;height:auto;overflow:visible}
+.dance{width:min(420px,100%);margin:36px 0 0 2px}
+.dance .card{padding:12px;border-radius:5px;transform:rotate(-4deg);box-shadow:1px 8px 28px #39152724}
+.dance img{aspect-ratio:396/570;object-position:50% 34%;border-radius:2px}
+.dance figcaption{margin-top:8px;font-size:31px}
+.dance .tape{left:29.5%;top:-36px;width:35.7%;height:35px;transform:rotate(4deg);opacity:.73}
 
+.story{display:grid;grid-template-columns:minmax(0,476fr) minmax(0,644fr);gap:clamp(40px,6.95vw,100px);align-items:center;padding-block:100px;max-width:1440px;padding-inline:clamp(20px,7.64vw,110px)}
+.story .soft{font-size:20px;margin:22px 0}
+.tl li{display:grid;grid-template-columns:114px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.tl b{color:var(--rose);font-weight:700}
+
+.needs{background:var(--pink)}
+.needs .wrap{padding-block:80px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px;margin:44px 0}
+.grid h3{margin:13px 0}
+.fund{display:flex;align-items:center;gap:20px;background:#fff;border-radius:18px;padding:24px 30px}
+
+.help{display:grid;grid-template-columns:minmax(0,500fr) minmax(0,648fr);gap:clamp(40px,6.95vw,100px);padding-block:96px}
+.quote{text-wrap:balance;margin-top:25px;font:500 clamp(34px,3.13vw,45px)/1.12 var(--hand);color:var(--rose)}
+.ways li{display:flex;gap:22px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ways h3{margin-bottom:8px;overflow-wrap:anywhere}
+
+.foot{background:var(--ink);color:#fff}
+.foot .wrap{padding-block:50px 32px}
+.foot :focus-visible{outline-color:#ffaec9}
+.write{display:flex;justify-content:space-between;align-items:center;gap:28px}
+.write h2{font:600 42px/1.25 var(--hand);letter-spacing:0;color:#ffaec9;margin-bottom:6px}
+.mail{display:inline-flex;align-items:center;gap:16px;background:var(--pink);color:var(--ink);border-radius:50px;padding:17px 26px;font:700 21px/1.13 var(--head);letter-spacing:-.024em;white-space:nowrap}
+.mail:focus-visible{border-radius:50px}
+.base{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:42px;padding-top:26px;border-top:1px solid #ffffff33;font-size:14px;line-height:1.4;color:#ddd0df}
+.base .logo{font-size:22px;color:#fff}
+.base .logo .i{color:#ffaec9}
+
+@media(max-width:1000px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px}
+ .burger{display:block}
+ .links{display:none;position:absolute;z-index:5;top:calc(100% + 10px);right:0;flex-direction:column;gap:0;min-width:230px;padding:10px 22px;background:#fff;border-radius:18px;box-shadow:0 14px 35px #5c193233;font-size:18px}
+ .links[data-open]{display:flex}
+ .links a{padding-block:12px}
+}
+@media(min-width:801px) and (max-width:1439px){:root{--h1:6.32vw}html[lang=ru]{--h1:5.5vw}}
+@media(max-width:800px){
+ .nav{padding-top:18px;gap:12px}
+ .intro,.story,.help{grid-template-columns:minmax(0,1fr)}
+ .intro{padding:34px 0 64px;gap:48px}
+ .appeal{padding-top:0}
+ .lead{margin:22px 0 26px}
+ .home{width:min(430px,94%);margin-inline:auto;left:2.5%}
+ .story{padding:64px var(--pad);gap:56px}
+ .dance{width:min(380px,92%);margin:30px auto 0}
+ .needs .wrap,.help{padding-block:60px}
+ .grid{margin:34px 0}
+ .write,.base{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:560px){
+ .logo{font-size:23px;gap:8px}
+ .tools{gap:0}
+ .burger{padding:8px 4px 8px 8px}
+ .lang .i{display:none}
+ .row .btn{width:100%}
+ .tl li{grid-template-columns:minmax(0,1fr);gap:2px}
+ .grid{grid-template-columns:minmax(0,1fr);gap:28px}
+ .grid li{display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:18px}
+ .grid h3{margin:3px 0 6px}
+ .grid p{grid-column:2}
+ .fund{align-items:flex-start;padding:22px 20px;gap:16px}
+ .ways li{gap:16px}
+ .mail{font-size:17px;gap:12px;padding:16px 22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+<script>
+{let s=null;try{s=localStorage.getItem('lang')}catch(e){}document.documentElement.lang=location.hash==='#ru'||(s==='ru'&&location.hash!=='#pl')?'ru':'pl'}
+</script>
 </head>
 <body>
-
-<div class="top"><b>Droga Marii</b><div class="lang" role="group" aria-label="Język / Язык"><button type="button" data-set="pl" aria-pressed="true"><span>PL</span></button><button type="button" data-set="ru" aria-pressed="false"><span>RU</span></button></div></div>
-
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><symbol id="i-heart-handshake" viewBox="0 0 24 24"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></symbol><symbol id="i-share-2" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /> <circle cx="6" cy="12" r="3" /> <circle cx="18" cy="19" r="3" /> <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" /> <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></symbol><symbol id="i-hospital" viewBox="0 0 24 24"><path d="M12 7v4" /> <path d="M14 21v-3a2 2 0 0 0-4 0v3" /> <path d="M14 9h-4" /> <path d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2" /> <path d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16" /></symbol><symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol><symbol id="i-scan-line" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /> <path d="M17 3h2a2 2 0 0 1 2 2v2" /> <path d="M21 17v2a2 2 0 0 1-2 2h-2" /> <path d="M7 21H5a2 2 0 0 1-2-2v-2" /> <path d="M7 12h10" /></symbol><symbol id="i-train-front" viewBox="0 0 24 24"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" /> <path d="m9 15-1-1" /> <path d="m15 15 1-1" /> <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" /> <path d="m8 19-2 3" /> <path d="m16 19 2 3" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-music-2" viewBox="0 0 24 24"><path d="m19 6-5.2-3.9a.5.5 0 0 0-.8.4V18" /> <circle cx="9" cy="18" r="4" /></symbol><symbol id="i-percent" viewBox="0 0 24 24"><line x1="19" x2="5" y1="5" y2="19" /> <circle cx="6.5" cy="6.5" r="2.5" /> <circle cx="17.5" cy="17.5" r="2.5" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol></svg>
 <header class="hero">
-  <div class="shot"><img src="img/masza-taniec.jpg" width="638" height="1220" alt="Masza tańczy" data-alt-ru="Маша танцует"></div>
-  <div>
-    <h1 data-l="pl">Jeszcze w październiku Masza tańczyła</h1><h1 data-l="ru">Ещё в октябре Маша танцевала</h1>
-    <p class="sub" data-l="pl"><strong>Dziś ma za sobą operację guza mózgu.</strong> Ma 25 lat i bardzo chce wrócić na parkiet. Pomóż jej.</p><p class="sub" data-l="ru"><strong>Сегодня у неё позади операция на мозге.</strong> Ей 25 лет, и она очень хочет вернуться к танцам. Помогите ей.</p>
-    <a class="btn donate" href="#pomoc"><span data-l="pl">Wesprzyj Maszę</span><span data-l="ru">Поддержать Машу</span></a><br><span class="soon nolink"><span data-l="pl">Zbiórka w Fundacji Siepomaga rusza wkrótce. Link pojawi się tutaj.</span><span data-l="ru">Сбор в фонде Siepomaga скоро откроется. Ссылка появится здесь.</span></span>
+ <div class="wrap">
+  <div class="nav">
+   <a class="logo" href="/"><svg class="i" width="36" height="36" aria-hidden="true"><use href="#i-heart-handshake"/></svg>Droga Marii</a>
+   <nav class="links" id="menu" aria-label="Menu">
+    <a href="#historia"><span data-l="pl">Historia Maszy</span><span data-l="ru" lang="ru">История Маши</span></a>
+    <a href="#zbiorka"><span data-l="pl">Na co zbieramy</span><span data-l="ru" lang="ru">На что собираем</span></a>
+    <a href="#pomoc"><span data-l="pl">Jak pomóc</span><span data-l="ru" lang="ru">Как помочь</span></a>
+    <a href="#kontakt"><span data-l="pl">Kontakt</span><span data-l="ru" lang="ru">Контакты</span></a>
+   </nav>
+   <div class="tools">
+    <div class="lang" role="group" aria-label="Język / Язык"><svg class="i" width="18" height="18" aria-hidden="true"><use href="#i-globe"/></svg><button type="button" data-set="pl" aria-label="Polski">PL</button><i aria-hidden="true">/</i><button type="button" data-set="ru" aria-label="Русский">RU</button></div>
+    <button class="burger" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i" width="26" height="26" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i" width="26" height="26" aria-hidden="true"><use href="#i-x"/></svg></button>
+   </div>
   </div>
+  <div class="intro">
+   <div class="appeal">
+    <h1><span data-l="pl">Pomóż Maszy <em>wrócić do tańca</em></span><span data-l="ru" lang="ru">Помогите Маше <em>вернуться к танцам</em></span></h1>
+    <p class="lead" data-l="pl">Masza ma 25 lat. Po operacji guza mózgu czeka ją długa rehabilitacja. Jej marzeniem jest znów stanąć na parkiecie.</p><p class="lead" data-l="ru" lang="ru">Маше 25 лет. После операции на мозге её ждёт долгая реабилитация. Она мечтает снова выйти на паркет.</p>
+    <div class="row">
+     <a class="btn main nolink" href="#pomoc"><svg class="i" width="21" height="21" aria-hidden="true"><use href="#i-heart"/></svg><span data-l="pl">Jak mogę pomóc?</span><span data-l="ru" lang="ru">Как я могу помочь?</span></a>
+     <a class="btn main haslink" hidden><svg class="i" width="21" height="21" aria-hidden="true"><use href="#i-heart"/></svg><span data-l="pl">Wesprzyj Maszę</span><span data-l="ru" lang="ru">Поддержать Машу</span></a>
+     <button class="btn" type="button" id="share"><svg class="i" width="21" height="21" aria-hidden="true"><use href="#i-share-2"/></svg><span id="share-label" aria-live="polite"><span data-l="pl">Udostępnij</span><span data-l="ru" lang="ru">Поделиться</span></span></button>
+    </div>
+    <div class="status nolink"><svg class="i" width="17" height="17" aria-hidden="true"><use href="#i-info"/></svg><span data-l="pl">Zbiórka w Fundacji Siepomaga ruszy wkrótce.</span><span data-l="ru" lang="ru">Сбор в фонде Siepomaga скоро откроется.</span></div>
+   </div>
+   <div class="photo home">
+    <figure class="card"><img src="img/masza-dom.jpg" width="638" height="1220" alt="Masza w domu, uśmiecha się do zdjęcia" data-alt-ru="Маша дома, улыбается в камеру"><figcaption><span data-l="pl">Masza, 25 lat</span><span data-l="ru" lang="ru">Маша, 25 лет</span></figcaption></figure>
+    <span class="tape"></span>
+    <svg class="draw" viewBox="0 0 100 100" fill="none" stroke="#c62c60" stroke-width="5.5" stroke-linecap="round" aria-hidden="true"><path d="M42 88c-11-20-47-56-32-72 12-13 25 5 31 25 16-37 59-41 51-9-5 21-39 41-54 60m1-5q36-32 45-48"/></svg>
+   </div>
+  </div>
+ </div>
 </header>
 
-<section class="band story" id="historia">
-  <div class="wrap">
-    <h2 data-l="pl">Co się stało</h2><h2 data-l="ru">Что случилось</h2>
-    <p class="sub" data-l="pl">Masza tańczy, studiuje na dwóch uczelniach i pracuje. Jesienią jej życie zmieniło się w jedną noc.</p><p class="sub" data-l="ru">Маша танцует, учится в двух университетах и работает. Этой осенью её жизнь изменилась за одну ночь.</p>
-    <ol class="tl">
-      <li><time>21.10.2026</time><p data-l="pl">W nocy atak. Szpital Bródno w Warszawie, badania i diagnoza: guz mózgu.</p><p data-l="ru">Ночью приступ. Больница Бродно в Варшаве, обследования и диагноз: опухоль мозга.</p></li>
-      <li><time>02.12.2026</time><p data-l="pl">Szpital Sainte-Anne w Paryżu, u profesora Pallud, specjalisty od operacji w wybudzeniu.</p><p data-l="ru">Больница Sainte-Anne в Париже, у профессора Pallud, специалиста по операциям в сознании.</p></li>
-      <li><time>03.12.2026</time><p data-l="pl">Operacja. Przez dwie godziny Masza była przytomna i wykonywała zadania lekarzy, żeby chronić mowę i ruch. Dała radę.</p><p data-l="ru">Операция. Два часа Маша была в сознании и выполняла задания врачей, чтобы сохранить речь и движения. Она справилась.</p></li>
-      <li><time>08.12.2026</time><p data-l="pl">Wypis ze szpitala. Pierwsze dni w domu.</p><p data-l="ru">Выписка из больницы. Первые дни дома.</p></li>
-      <li class="now"><time><span data-l="pl">Teraz</span><span data-l="ru">Сейчас</span></time><p data-l="pl">Długi powrót do sił. Lekarze będą ją regularnie kontrolować.</p><p data-l="ru">Долгое восстановление. Врачи будут регулярно наблюдать Машу.</p></li>
-    </ol>
-    <h3 data-l="pl">Co ją czeka</h3><h3 data-l="ru">Что ей предстоит</h3>
-    <div class="need">
-      <div><b><span data-l="pl">Rachunek ze szpitala</span><span data-l="ru">Счёт больницы</span></b><span data-l="pl">za operację w Paryżu, jeszcze go nie znamy</span><span data-l="ru">за операцию в Париже, мы его ещё не получили</span></div>
-      <div><b><span data-l="pl">Rehabilitacja</span><span data-l="ru">Реабилитация</span></b><span data-l="pl">żeby wrócić do pełnej sprawności</span><span data-l="ru">чтобы полностью восстановиться</span></div>
-      <div><b><span data-l="pl">Rezonans kontrolny</span><span data-l="ru">Контрольная МРТ</span></b><span data-l="pl">i wizyty u profesora w Paryżu</span><span data-l="ru">и визиты к профессору в Париж</span></div>
-      <div><b><span data-l="pl">Leki i dojazdy</span><span data-l="ru">Лекарства и дорога</span></b><span data-l="pl">między Warszawą a Paryżem</span><span data-l="ru">между Варшавой и Парижем</span></div>
-    </div>
-  </div>
+<main>
+<section class="wrap story" id="historia">
+ <div class="photo dance">
+  <figure class="card"><img src="img/masza-taniec.jpg" width="638" height="1220" loading="lazy" alt="Masza tańczy na sali" data-alt-ru="Маша танцует в зале"><figcaption><span data-l="pl">Jeszcze w październiku…</span><span data-l="ru" lang="ru">Ещё в октябре…</span></figcaption></figure>
+  <span class="tape"></span>
+ </div>
+ <div>
+  <h2><span data-l="pl">Historia Maszy</span><span data-l="ru" lang="ru">История Маши</span></h2>
+  <p class="soft" data-l="pl">Masza tańczy, studiuje na dwóch uczelniach i pracuje. Jesienią jej życie zmieniło się w jedną noc.</p><p class="soft" data-l="ru" lang="ru">Маша танцует, учится в двух университетах и работает. Этой осенью её жизнь изменилась за одну ночь.</p>
+  <ol class="tl">
+   <li><b>21.10.2026</b><p data-l="pl">Po nocnym ataku Masza trafia do Szpitala Bródnowskiego w Warszawie. Diagnoza: guz mózgu.</p><p data-l="ru" lang="ru">После ночного приступа Маша попадает в Брудновскую больницу в Варшаве. Диагноз: опухоль мозга.</p></li>
+   <li><b>02.12.2026</b><p data-l="pl">W paryskim szpitalu <span class="nw">Sainte-Anne</span> opiekę nad Maszą przejmuje profesor Pallud, specjalista od operacji w wybudzeniu.</p><p data-l="ru" lang="ru">В парижской больнице <span class="nw">Sainte-Anne</span> Машу принимает профессор Pallud, специалист по операциям в сознании.</p></li>
+   <li><b>03.12.2026</b><p data-l="pl">Podczas operacji Masza przez dwie godziny jest przytomna. Wykonuje zadania, które pomagają lekarzom chronić jej mowę i sprawność ruchową.</p><p data-l="ru" lang="ru">Во время операции Маша два часа находится в сознании. Она выполняет задания, которые помогают врачам сохранить её речь и движения.</p></li>
+   <li><b>08.12.2026</b><p data-l="pl">Masza wychodzi ze szpitala. Pierwsze dni w domu.</p><p data-l="ru" lang="ru">Машу выписывают из больницы. Первые дни дома.</p></li>
+   <li><b><span data-l="pl">Teraz</span><span data-l="ru" lang="ru">Сейчас</span></b><p data-l="pl">Masza wraca do sił. Czekają ją rehabilitacja i regularne badania kontrolne.</p><p data-l="ru" lang="ru">Маша восстанавливается. Впереди реабилитация и регулярные контрольные обследования.</p></li>
+  </ol>
+ </div>
 </section>
 
-<section class="band hope" id="pomoc">
-  <div class="wrap">
-    <img src="img/masza-dom.jpg" alt="Masza w domu" data-alt-ru="Маша дома" loading="lazy">
-    <div>
-      <p class="q" data-l="pl">„Bardzo chcemy, żeby następna wiadomość była o tańcu.”</p><p class="q" data-l="ru">«Мы очень хотим, чтобы следующая новость была про танцы.»</p>
-      <p data-l="pl">Pieniądze będą trafiać na subkonto Maszy w Fundacji Siepomaga, nie do rodziny. Rachunki za leczenie zapłaci fundacja. Jeśli coś pokryje ubezpieczenie, środki pójdą na rehabilitację i dalsze leczenie.</p><p data-l="ru">Деньги будут поступать на субсчёт Маши в фонде Siepomaga, а не семье. Счета за лечение оплатит сам фонд. Если что-то покроет страховка, деньги пойдут на реабилитацию и дальнейшее лечение.</p>
-      <a class="btn donate needlink" href="#pomoc" hidden><span data-l="pl">Wesprzyj Maszę</span><span data-l="ru">Поддержать Машу</span></a><br><span class="soon nolink"><span data-l="pl">Zbiórka w Fundacji Siepomaga rusza wkrótce. Link pojawi się tutaj.</span><span data-l="ru">Сбор в фонде Siepomaga скоро откроется. Ссылка появится здесь.</span></span>
-      <div class="ways">
-        <div><b><span data-l="pl">Udostępnij</span><span data-l="ru">Поделитесь</span></b><span data-l="pl">Wyślij drogamarii.pl bliskim.</span><span data-l="ru">Отправьте drogamarii.pl близким.</span></div>
-        <div><b><span data-l="pl">1,5% podatku</span><span data-l="ru">1,5% налога</span></b><span data-l="pl">KRS 0000396361, cel szczegółowy wkrótce.</span><span data-l="ru">KRS 0000396361, цель для Маши скоро.</span></div>
-        <div><b>#TańczęDlaMaszy</b><span data-l="pl">Zatańcz dla Maszy i nominuj trzy osoby.</span><span data-l="ru">Станцуйте для Маши и передайте эстафету.</span></div>
-      </div>
-    </div>
-  </div>
+<section class="needs" id="zbiorka">
+ <div class="wrap">
+  <h2><span data-l="pl">Na co zbieramy?</span><span data-l="ru" lang="ru">На что собираем?</span></h2>
+  <ul class="grid">
+   <li><span class="rose"><svg class="i" width="34" height="34" aria-hidden="true"><use href="#i-hospital"/></svg></span><h3><span data-l="pl">Operacja</span><span data-l="ru" lang="ru">Операция</span></h3><p class="soft" data-l="pl">Czekamy na rachunek ze szpitala <span class="nw">Sainte-Anne</span> w Paryżu.</p><p class="soft" data-l="ru" lang="ru">Ждём счёт из больницы <span class="nw">Sainte-Anne</span> в Париже.</p></li>
+   <li><span class="rose"><svg class="i" width="34" height="34" aria-hidden="true"><use href="#i-activity"/></svg></span><h3><span data-l="pl">Rehabilitacja</span><span data-l="ru" lang="ru">Реабилитация</span></h3><p class="soft" data-l="pl">Ćwiczenia pomogą Maszy wrócić do pełnej sprawności.</p><p class="soft" data-l="ru" lang="ru">Занятия помогут Маше полностью восстановиться.</p></li>
+   <li><span class="rose"><svg class="i" width="34" height="34" aria-hidden="true"><use href="#i-scan-line"/></svg></span><h3><span data-l="pl">Badania kontrolne</span><span data-l="ru" lang="ru">Обследования</span></h3><p class="soft" data-l="pl">Rezonans magnetyczny i wizyty u profesora w Paryżu.</p><p class="soft" data-l="ru" lang="ru">Контрольная МРТ и визиты к профессору в Париже.</p></li>
+   <li><span class="rose"><svg class="i" width="34" height="34" aria-hidden="true"><use href="#i-train-front"/></svg></span><h3><span data-l="pl">Leki i dojazdy</span><span data-l="ru" lang="ru">Лекарства и дорога</span></h3><p class="soft" data-l="pl">Leki oraz podróże między Warszawą a Paryżem.</p><p class="soft" data-l="ru" lang="ru">Лекарства и поездки между Варшавой и Парижем.</p></li>
+  </ul>
+  <div class="fund"><span class="rose"><svg class="i" width="34" height="34" aria-hidden="true"><use href="#i-shield-check"/></svg></span><p data-l="pl">Wpłaty trafią na subkonto Maszy w Fundacji Siepomaga, nie do rodziny. Fundacja opłaci rachunki za leczenie. Jeśli część kosztów pokryje ubezpieczenie, pozostałe środki pomogą sfinansować rehabilitację i dalsze leczenie.</p><p data-l="ru" lang="ru">Пожертвования поступят на субсчёт Маши в фонде Siepomaga, а не семье. Счета за лечение оплатит фонд. Если часть расходов покроет страховка, оставшиеся средства пойдут на реабилитацию и дальнейшее лечение.</p></div>
+ </div>
 </section>
 
-<section class="band end" id="kontakt">
-  <h2 data-l="pl">Napisz do nas</h2><h2 data-l="ru">Напишите нам</h2>
-  <p data-l="pl">Pytania, warsztaty taneczne, pomoc w inny sposób:</p><p data-l="ru">Вопросы, мастер-классы, другая помощь:</p>
-  <a class="mail" href="mailto:kontakt@drogamarii.pl">kontakt@drogamarii.pl</a>
+<section class="wrap help" id="pomoc">
+ <div>
+  <h2><span data-l="pl">Jak możesz pomóc?</span><span data-l="ru" lang="ru">Как можно помочь?</span></h2>
+  <p class="quote" data-l="pl">„Bardzo chcemy, żeby następna wiadomość była o tańcu.”</p><p class="quote" data-l="ru" lang="ru">«Мы очень хотим, чтобы следующая новость была про танцы».</p>
+ </div>
+ <ul class="ways">
+  <li class="haslink" hidden><span class="rose"><svg class="i" width="25" height="25" aria-hidden="true"><use href="#i-heart"/></svg></span><div><h3><span data-l="pl">Wpłać na zbiórkę</span><span data-l="ru" lang="ru">Поддержите сбор</span></h3><p class="soft"><a class="haslink rose" hidden><span data-l="pl">Zbiórka Maszy w Fundacji Siepomaga</span><span data-l="ru" lang="ru">Сбор Маши в фонде Siepomaga</span></a></p></div></li>
+  <li><span class="rose"><svg class="i" width="25" height="25" aria-hidden="true"><use href="#i-share-2"/></svg></span><div><h3><span data-l="pl">Udostępnij stronę</span><span data-l="ru" lang="ru">Поделитесь сайтом</span></h3><p class="soft"><span data-l="pl">Wyślij drogamarii.pl bliskim.</span><span data-l="ru" lang="ru">Отправьте drogamarii.pl близким.</span> <span class="nolink"><span data-l="pl">Link do zbiórki w Fundacji Siepomaga pojawi się tutaj, gdy zbiórka ruszy.</span><span data-l="ru" lang="ru">Ссылка на сбор в фонде Siepomaga появится здесь, когда он откроется.</span></span></p></div></li>
+  <li><span class="rose"><svg class="i" width="25" height="25" aria-hidden="true"><use href="#i-music-2"/></svg></span><div><h3>#TańczęDlaMaszy</h3><p class="soft" data-l="pl">Zatańcz dla Maszy i nominuj trzy osoby.</p><p class="soft" data-l="ru" lang="ru">Станцуйте для Маши и передайте эстафету трём друзьям.</p></div></li>
+  <li><span class="rose"><svg class="i" width="25" height="25" aria-hidden="true"><use href="#i-percent"/></svg></span><div><h3><span data-l="pl">Przekaż 1,5% podatku</span><span data-l="ru" lang="ru">Передайте 1,5% налога</span></h3><p class="soft" data-l="pl">KRS 0000396361. Cel szczegółowy dla Maszy podamy wkrótce.</p><p class="soft" data-l="ru" lang="ru">KRS 0000396361. Целевое назначение для Маши сообщим скоро.</p></div></li>
+ </ul>
 </section>
-<footer><p data-l="pl">Strona nie przyjmuje wpłat. Wpłaty tylko przez Fundację Siepomaga (KRS 0000396361).</p><p data-l="ru">Сайт не принимает деньги. Пожертвования только через фонд Siepomaga (KRS 0000396361).</p></footer>
+</main>
+
+<footer class="foot" id="kontakt">
+ <div class="wrap">
+  <div class="write">
+   <div><h2><span data-l="pl">Napisz do nas</span><span data-l="ru" lang="ru">Напишите нам</span></h2><p data-l="pl">Masz pytanie lub chcesz zorganizować warsztaty taneczne?</p><p data-l="ru" lang="ru">Есть вопрос или хотите провести танцевальный мастер-класс?</p></div>
+   <a class="mail" href="mailto:kontakt@drogamarii.pl"><span class="rose"><svg class="i" width="23" height="23" aria-hidden="true"><use href="#i-mail"/></svg></span>kontakt@drogamarii.pl</a>
+  </div>
+  <div class="base"><span class="logo"><svg class="i" width="29" height="29" aria-hidden="true"><use href="#i-heart-handshake"/></svg>Droga Marii</span><p data-l="pl">Strona nie przyjmuje wpłat. Wpłaty tylko przez Fundację Siepomaga (KRS 0000396361).</p><p data-l="ru" lang="ru">Сайт не принимает деньги. Пожертвования только через фонд Siepomaga (KRS 0000396361).</p></div>
+ </div>
+</footer>
 
 <script>
 {
   const LINK = ""; // link do zbiórki Siepomaga
+  const root = document.documentElement, all = s => document.querySelectorAll(s);
   const setLang = l => {
-    document.documentElement.lang = l;
-    for (const i of document.querySelectorAll('img[data-alt-ru]')) { i.dataset.altPl ??= i.alt; i.alt = l === 'ru' ? i.dataset.altRu : i.dataset.altPl; }
-    for (const b of document.querySelectorAll('.lang button')) b.setAttribute('aria-pressed', b.dataset.set === l);
-    try { localStorage.setItem('lang', l); } catch (e) {}
+    root.lang = l;
+    for (const i of all('img[data-alt-ru]')) { i.dataset.altPl ??= i.alt; i.alt = l === 'ru' ? i.dataset.altRu : i.dataset.altPl; }
+    for (const b of all('.lang button')) b.setAttribute('aria-pressed', b.dataset.set === l);
   };
-  for (const b of document.querySelectorAll('.lang button')) b.addEventListener('click', () => setLang(b.dataset.set));
-  let saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
-  setLang(location.hash === '#ru' ? 'ru' : (saved || 'pl'));
-  if (LINK) { for (const a of document.querySelectorAll('a.donate')) { a.href = LINK; a.target = '_blank'; a.rel = 'noopener'; } for (const n of document.querySelectorAll('.nolink')) n.remove(); for (const a of document.querySelectorAll('.needlink')) a.hidden = false; }
-  
+  for (const b of all('.lang button')) b.addEventListener('click', () => { setLang(b.dataset.set); try { localStorage.setItem('lang', b.dataset.set); } catch (e) {} });
+  setLang(root.lang);
+
+  const burger = document.querySelector('.burger'), menu = document.getElementById('menu');
+  const toggle = open => { menu.toggleAttribute('data-open', open); burger.setAttribute('aria-expanded', open); };
+  burger.addEventListener('click', () => toggle(!menu.hasAttribute('data-open')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) toggle(false); });
+  document.addEventListener('click', e => { if (!e.target.closest('.nav')) toggle(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.hasAttribute('data-open')) { toggle(false); burger.focus(); } });
+
+  const label = document.getElementById('share-label'), labelHtml = label.innerHTML;
+  const copy = async text => {
+    try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+    const t = document.createElement('textarea');
+    t.value = text; t.style.cssText = 'position:fixed;opacity:0'; document.body.append(t); t.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    t.remove(); return ok;
+  };
+  document.getElementById('share').addEventListener('click', async () => {
+    const ru = root.lang === 'ru', url = 'https://drogamarii.pl/' + (ru ? '#ru' : '');
+    if (navigator.share) {
+      try { await navigator.share({ title: 'Droga Marii', text: ru ? 'Помогите Маше вернуться к танцам' : 'Pomóż Maszy wrócić do tańca', url }); return; }
+      catch (e) { if (e.name === 'AbortError') return; }
+    }
+    label.textContent = await copy(url) ? (ru ? 'Ссылка скопирована' : 'Link skopiowany') : 'drogamarii.pl';
+    setTimeout(() => { label.innerHTML = labelHtml; }, 2500);
+  });
+
+  if (LINK) {
+    for (const n of all('.nolink')) n.remove();
+    for (const n of all('.haslink')) { n.hidden = false; if (n.tagName === 'A') { n.href = LINK; n.target = '_blank'; n.rel = 'noopener'; } }
+  }
 }
 </script>
 </body>
